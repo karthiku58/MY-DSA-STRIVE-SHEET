@@ -1,0 +1,350 @@
+. Array Traversal
+Find Sum of Array
+Find Average of Array
+Find Maximum Element
+Find Minimum Element
+Count Even Numbers
+Count Odd Numbers
+Find Second Largest Element
+Find Second Smallest Element
+Check Array Sorted or Not
+Reverse Array
+Print Alternate Elements
+Count Positive Numbers
+Count Negative Numbers
+Find Frequency of Element
+Find Missing Number
+Array Rotation Check
+Replace Elements with Greatest Right
+Sum of Digits in Array
+Find Difference Max-Min
+Largest Three Elements
+2. Searching Arrays
+Linear Search
+Binary Search
+First Occurrence
+Last Occurrence
+Search Insert Position
+Count Occurrences
+Find Floor
+Find Ceil
+Peak Element
+Search Rotated Array
+Search 2D Matrix
+Find Pivot
+Find Single Element
+Infinite Sorted Array
+Square Root
+K Closest Elements
+Minimum in Rotated Array
+Binary Search Recursive
+Lower Bound
+Upper Bound
+3. Sorting Arrays
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort
+Quick Sort
+Heap Sort
+Counting Sort
+Radix Sort
+Bucket Sort
+Sort Colors
+Relative Sort Array
+Sort By Frequency
+Sort Even Odd
+Merge Sorted Arrays
+Kth Largest Element
+Kth Smallest Element
+Sort 0s 1s 2s
+Wiggle Sort
+Nearly Sorted Array
+Count Inversions
+4. Two Pointers
+Two Sum II
+Pair With Target Sum
+Remove Duplicates
+Remove Element
+Move Zeroes
+Squares of Sorted Array
+Container With Most Water
+3Sum
+4Sum
+Triplet Closest Sum
+Dutch National Flag
+Merge Sorted Arrays
+Trapping Rain Water
+Pair Difference
+Reverse Array
+Partition Array
+Boats To Save People
+Valid Palindrome
+Sort Array By Parity
+Max Consecutive Ones
+5. Sliding Window
+Maximum Sum Subarray K
+Average Subarray K
+Maximum Average Subarray
+Longest Subarray Ones
+Maximum Consecutive Ones III
+Fruit Into Baskets
+Minimum Size Subarray Sum
+Subarray Product Less Than K
+Sliding Window Maximum
+Longest Repeating Character
+Diet Plan Performance
+Grumpy Bookstore Owner
+Count Nice Subarrays
+Binary Subarrays Sum
+K Radius Averages
+Distinct Subarrays
+Fixed Window Maximum
+Longest Equal Subarray
+Maximum Erasure Value
+Continuous Subarrays
+6. Prefix Sum
+Range Sum Query
+Running Sum
+Pivot Index
+Subarray Sum Equals K
+Continuous Subarray Sum
+Count Nice Subarrays
+Equilibrium Index
+Product Except Self
+Left Right Difference
+Count Odd Sum Subarrays
+Max Score Split Array
+Matrix Prefix Sum
+Corporate Flight Bookings
+Difference Array
+Car Pooling
+Shifting Letters
+Count Vowel Strings
+Count Good Subarrays
+Maximum Population Year
+Grid Prefix Sum
+7. Kadane's Algorithm
+Maximum Subarray
+Maximum Circular Subarray
+Largest Sum Contiguous
+Maximum Product Subarray
+K Concatenation Maximum Sum
+Maximum Difference
+Best Time Buy Sell Stock
+Maximum Sum Rectangle
+Maximum Absolute Sum
+Maximum Alternating Sum
+Maximum Ascending Sum
+Largest Positive Negative Sum
+Maximum Consecutive Difference
+Largest Segment Sum
+Largest Gain
+Circular Kadane
+Largest Running Sum
+Maximum Score Subarray
+Maximum Strength
+Largest Window Sum
+8. Hashing Arrays
+Two Sum
+Contains Duplicate
+Contains Duplicate II
+Majority Element
+Majority Element II
+Longest Consecutive Sequence
+Find Duplicate Number
+Missing Number
+Single Number
+Intersection Arrays
+Happy Number
+Top K Frequent Elements
+Frequency Sort
+Longest Harmonious Subsequence
+Subarray Sum Equals K
+Count Distinct Elements
+Pair Sum
+Pair Difference
+First Unique Element
+Relative Ranks
+9. Dutch National Flag
+Sort Colors
+Sort 0s 1s 2s
+Segregate Positive Negative
+Segregate Even Odd
+Partition Array
+Move Zeros
+Rearrange Array
+Rainbow Sort
+Three Way Partition
+Quick Sort Partition
+Pivot Partition
+Sort K Colors
+Segregate Binary Array
+Arrange Positives First
+Arrange Negatives First
+Stable Partition
+Custom Partition
+Partition Around Range
+DNF Variant
+Multi Partition
+10. Moore's Voting
+Majority Element
+Majority Element II
+Majority Element III
+Frequent Element
+N/3 Occurrence
+N/4 Occurrence
+Election Winner
+Most Frequent Element
+Voting System
+Dominating Element
+Popular Number
+Majority Character
+Repeated Number
+Candidate Element
+Stream Majority
+Frequent Stream
+Majority Subarray
+Dominant Index
+Majority Queries
+Majority Range
+11. XOR Arrays
+Single Number
+Single Number II
+Single Number III
+Missing Number
+Find Duplicate
+XOR Queries
+XOR Pair
+XOR Triplets
+XOR Subarrays
+XOR Matrix
+Maximum XOR
+Minimum XOR
+XOR Range
+XOR Prefix
+XOR Partition
+XOR Permutation
+XOR Missing
+XOR Unique
+XOR Game
+XOR Equal Pairs
+12. Cyclic Sort
+Missing Number
+Find Duplicate
+Find All Duplicates
+First Missing Positive
+Missing Numbers
+Corrupt Pair
+Set Mismatch
+Smallest Missing Positive
+Cyclic Placement
+Missing Integer
+Missing Ranges
+K Missing Positive
+Duplicate Missing
+Repeating Missing
+Missing Natural Number
+Array Restoration
+Invalid Numbers
+Cyclic Rearrangement
+Position Sort
+Missing Sequence
+13. Binary Search on Answer
+Aggressive Cows
+Allocate Books
+Painter Partition
+Capacity Ship Packages
+Koko Eating Bananas
+Minimum Days Bouquets
+Split Array Largest Sum
+Magnetic Force Balls
+Minimize Maximum Distance
+Gas Stations
+Smallest Divisor
+Chocolate Distribution
+Wood Cutting
+Rope Cutting
+Maximum Candies
+Repair Cars
+House Robber IV
+Minimum Time Trips
+Maximum Running Time
+Minimize Array Value
+14. Heap + Arrays
+Kth Largest Element
+Kth Smallest Element
+Top K Frequent Elements
+K Closest Points
+Merge K Sorted Arrays
+Median Data Stream
+Sort Nearly Sorted Array
+K Largest Elements
+Connect Ropes
+Sliding Window Median
+K Pairs Smallest Sums
+K Closest Numbers
+Smallest Range
+IPO
+Furthest Building
+Last Stone Weight
+Reorganize String
+Heap Sort
+Frequency Heap
+Priority Queue Problems
+Top 50 Must-Do Array Questions for Interviews
+
+If you're short on time, solve these first:
+
+Two Sum
+Best Time to Buy and Sell Stock
+Maximum Subarray
+Move Zeroes
+Rotate Array
+Merge Sorted Array
+Majority Element
+Sort Colors
+Missing Number
+Product Except Self
+Container With Most Water
+Trapping Rain Water
+3Sum
+4Sum
+Longest Consecutive Sequence
+Subarray Sum Equals K
+Sliding Window Maximum
+Maximum Average Subarray
+Kth Largest Element
+Top K Frequent Elements
+Aggressive Cows
+Allocate Books
+Koko Eating Bananas
+Capacity Ship Packages
+Find Duplicate Number
+First Missing Positive
+Single Number
+Single Number II
+Maximum Product Subarray
+Count Inversions
+Merge Intervals
+Insert Interval
+Next Permutation
+Rearrange Array Elements by Sign
+Gas Station
+Jump Game
+Jump Game II
+Candy
+Largest Rectangle Histogram
+Daily Temperatures
+Next Greater Element
+Longest Increasing Subsequence
+Maximum Circular Subarray
+Set Matrix Zeroes
+Spiral Matrix
+Search Rotated Sorted Array
+Find Peak Element
+Median of Two Sorted Arrays
+Split Array Largest Sum
+Minimize Maximum Distance to Gas Station
+
+These 50 problems alone cover most array patterns asked in coding interviews.
