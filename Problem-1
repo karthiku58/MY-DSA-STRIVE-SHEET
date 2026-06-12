@@ -1,0 +1,239 @@
+Maximum Average Subarray I - Sliding Window Approach (Java)
+Problem Statement
+
+Given an integer array nums and an integer k, find the contiguous subarray of length k that has the maximum average value and return that value.
+
+Example
+Input:
+nums = [1,12,-5,-6,50,3]
+k = 4
+
+Output:
+12.75
+
+Explanation:
+
+Subarray [12,-5,-6,50]
+
+Sum = 12 + (-5) + (-6) + 50
+    = 51
+
+Average = 51 / 4
+        = 12.75
+Java Solution
+import java.util.*;
+
+class Solution {
+    public double findMaxAverage(int[] nums, int k) {
+
+        int windowAverage = 0;
+        int MaximumAverage = 0;
+
+        // Calculate first window sum
+        for(int i = 0; i < k; i++) {
+            windowAverage = windowAverage + nums[i];
+        }
+
+        MaximumAverage = windowAverage;
+
+        // Slide the window
+        for(int i = k; i < nums.length; i++) {
+
+            windowAverage =
+                windowAverage - nums[i - k] + nums[i];
+
+            MaximumAverage =
+                Math.max(MaximumAverage, windowAverage);
+        }
+
+        return (double) MaximumAverage / k;
+    }
+}
+Approach
+
+Instead of calculating the sum of every subarray from scratch, we use the Sliding Window Technique.
+
+Steps
+Calculate the sum of the first k elements.
+Store it as the current maximum.
+Move the window one position to the right.
+Remove the element leaving the window.
+Add the new element entering the window.
+Update the maximum sum if needed.
+Return the maximum average.
+Dry Run with Each Iteration
+Input
+nums = [1,12,-5,-6,50,3]
+k = 4
+Array Representation
+Index : 0   1   2   3   4   5
+Value : 1  12  -5  -6  50   3
+Step 1: Calculate First Window Sum
+Loop
+for(int i = 0; i < k; i++)
+Iteration 1
+i = 0
+
+windowAverage = 0 + 1
+
+windowAverage = 1
+Iteration 2
+i = 1
+
+windowAverage = 1 + 12
+
+windowAverage = 13
+Iteration 3
+i = 2
+
+windowAverage = 13 + (-5)
+
+windowAverage = 8
+Iteration 4
+i = 3
+
+windowAverage = 8 + (-6)
+
+windowAverage = 2
+
+Current Window:
+
+[1,12,-5,-6]
+
+Window Sum:
+
+2
+Step 2: Initialize Maximum Sum
+MaximumAverage = windowAverage;
+MaximumAverage = 2
+Step 3: Slide the Window
+Formula
+windowAverage =
+windowAverage - nums[i-k] + nums[i];
+
+Where:
+
+nums[i-k] → element leaving the window
+
+nums[i] → element entering the window
+Iteration 1
+i = 4
+
+Current Window:
+
+[1,12,-5,-6]
+
+Current Sum:
+
+2
+
+Remove:
+
+nums[4-4]
+= nums[0]
+= 1
+
+Add:
+
+nums[4]
+= 50
+
+New Sum:
+
+windowAverage
+= 2 - 1 + 50
+
+= 51
+
+New Window:
+
+[12,-5,-6,50]
+
+Update Maximum:
+
+MaximumAverage
+
+= max(2,51)
+
+= 51
+Iteration 2
+i = 5
+
+Current Window:
+
+[12,-5,-6,50]
+
+Current Sum:
+
+51
+
+Remove:
+
+nums[5-4]
+= nums[1]
+= 12
+
+Add:
+
+nums[5]
+= 3
+
+New Sum:
+
+51 - 12 + 3
+
+= 42
+
+New Window:
+
+[-5,-6,50,3]
+
+Update Maximum:
+
+MaximumAverage
+
+= max(51,42)
+
+= 51
+Loop Ends
+i = 6
+
+Condition:
+
+6 < 6
+
+False
+
+Loop terminates.
+
+Final Calculation
+return (double) MaximumAverage / k;
+
+Substitute values:
+
+MaximumAverage = 51
+
+k = 4
+
+Result:
+
+51 / 4
+
+= 12.75
+
+Output:
+
+12.75
+Iteration Summary Table
+Step	Window	Sum	Maximum Sum
+Initial	[1,12,-5,-6]	2	2
+i = 4	[12,-5,-6,50]	51	51
+i = 5	[-5,-6,50,3]	42	51
+Time and Space Complexity
+Time Complexity
+O(n)
+
+Each element is processed once.
+
+Space Complexity
+O(1)
