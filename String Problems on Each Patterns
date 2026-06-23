@@ -1,0 +1,341 @@
+Complete String DSA Patterns in Java
+
+String problems in interviews are mostly solved using 10 major patterns. If you master these patterns and practice 10–15 problems from each, you can solve almost every String question asked in product-based companies.
+
+1. Frequency Count / HashMap Pattern
+When to Use
+Character counting
+Duplicate characters
+Anagrams
+Template
+HashMap<Character,Integer> map = new HashMap<>();
+
+for(char ch : s.toCharArray()){
+    map.put(ch, map.getOrDefault(ch,0)+1);
+}
+Problems
+Valid Anagram
+Find All Anagrams in String
+Ransom Note
+First Unique Character
+Majority Character
+Sort Characters By Frequency
+Group Anagrams
+Count Distinct Characters
+Character Frequency Count
+Most Frequent Character
+Check Permutation
+Find Duplicate Characters
+Common Characters
+Minimum Deletions to Make Frequencies Unique
+Count Good Substrings
+2. Sliding Window Pattern
+When to Use
+Substring
+Longest/Shortest
+Contiguous characters
+Template
+int left = 0;
+
+for(int right=0; right<s.length(); right++){
+
+    while(condition){
+        left++;
+    }
+}
+Problems
+Longest Substring Without Repeating Characters
+Longest Repeating Character Replacement
+Minimum Window Substring
+Permutation In String
+Find All Anagrams
+Maximum Vowels in Substring
+Longest Substring with K Distinct Characters
+Fruit Into Baskets
+Smallest Window Containing Pattern
+Longest Nice Substring
+Minimum Size Substring
+Longest Uniform Substring
+Count Substrings with K Distinct
+Binary Subarray Constraints
+Sliding Window Median
+
+Complexity:
+
+O(n)
+3. Two Pointer Pattern
+When to Use
+Palindrome
+Reverse String
+Sorted String Comparisons
+Template
+int left=0;
+int right=s.length()-1;
+
+while(left<right){
+    left++;
+    right--;
+}
+Problems
+Valid Palindrome
+Reverse String
+Reverse Vowels
+Merge Strings Alternately
+Backspace String Compare
+Is Subsequence
+Shortest Distance To Character
+Move Characters
+Compare Version Numbers
+Long Pressed Name
+Palindrome Check
+Reverse Words
+Sentence Similarity
+String Compression
+Reverse Prefix
+4. Prefix Sum Pattern
+When to Use
+Character frequency range queries
+Template
+prefix[i]=prefix[i-1]+value;
+Problems
+Count Vowels in Range
+Number of Wonderful Substrings
+Equal Character Count
+Range Frequency Queries
+Balanced String
+Character Query Problems
+Count Binary Substrings
+Substring Score Problems
+Prefix Character Counts
+Range Character Sum
+String Weight Queries
+DNA Sequence Analysis
+Equal 0s and 1s
+Longest Balanced Substring
+Count Special Substrings
+5. HashSet Pattern
+When to Use
+Duplicate Detection
+Unique Characters
+Template
+HashSet<Character> set =
+       new HashSet<>();
+Problems
+Longest Substring Without Repeating
+Unique Characters
+Happy String
+Distinct Substrings
+Duplicate Removal
+Count Distinct Characters
+String Permutations
+Detect Repeated Pattern
+Repeated DNA Sequences
+Remove Duplicate Letters
+Unique Morse Code Words
+Distinct Echo Substrings
+Character Presence
+Count Unique Words
+String Matching
+6. Palindrome Pattern
+When to Use
+
+Whenever problem contains:
+
+Palindrome
+Symmetric
+Mirror
+Reverse Equal
+Template
+while(left<right){
+    if(s.charAt(left)!=s.charAt(right))
+        return false;
+}
+Problems
+Valid Palindrome
+Longest Palindromic Substring
+Palindrome Partitioning
+Palindrome Number
+Shortest Palindrome
+Count Palindromic Substrings
+Longest Palindrome Length
+Break Palindrome
+Palindrome Linked List
+Palindrome Pairs
+Minimum Insertions for Palindrome
+Valid Palindrome II
+Longest Palindromic Subsequence
+Partition Labels
+Palindrome Rearrangement
+7. Expand Around Center Pattern
+Template
+while(left>=0 &&
+      right<s.length() &&
+      s.charAt(left)==s.charAt(right)){
+    
+    left--;
+    right++;
+}
+Problems
+Longest Palindromic Substring
+Count Palindromic Substrings
+Palindrome Expansion
+Mirror Substring
+Symmetric Substring
+Longest Even Palindrome
+Longest Odd Palindrome
+Palindrome Count
+Center Expansion Problems
+Substring Palindrome Detection
+Palindrome Radius
+Longest Mirror String
+Symmetry Detection
+Expand Palindrome Queries
+Closest Palindrome
+8. Stack Pattern
+When to Use
+Brackets
+Expression Evaluation
+Template
+Stack<Character> stack =
+      new Stack<>();
+Problems
+Valid Parentheses
+Remove Adjacent Duplicates
+Decode String
+Simplify Path
+Remove Stars
+Make String Great
+Remove K Digits
+Basic Calculator
+Evaluate Reverse Polish Notation
+Score of Parentheses
+Minimum Remove Parentheses
+Parse Expression
+String Explosion
+Bracket Matching
+Nested Decoding
+9. Dynamic Programming Pattern
+When to Use
+Longest
+Minimum
+Maximum
+Count Ways
+Problems
+Longest Common Subsequence
+Edit Distance
+Longest Palindromic Subsequence
+Distinct Subsequences
+Word Break
+Interleaving String
+Decode Ways
+Wildcard Matching
+Regex Matching
+Minimum Insertions
+Shortest Common Supersequence
+String Chain
+Palindrome Partitioning II
+Count Subsequences
+Longest Repeating Subsequence
+10. Trie Pattern
+When to Use
+Prefix
+Dictionary
+Autocomplete
+Word Search
+Problems
+Implement Trie
+Word Search II
+Replace Words
+Design Add Search Words
+Longest Word Dictionary
+Prefix Matching
+Magic Dictionary
+Stream Checker
+Autocomplete System
+Search Suggestions
+Word Filter
+Prefix Count
+Lexicographical Order
+Contacts Problem
+Phone Directory
+11. KMP Pattern
+When to Use
+Pattern Matching
+Substring Search
+Problems
+Implement strStr()
+Find Pattern in Text
+Repeated Substring Pattern
+String Rotation
+Prefix Function
+Longest Prefix Suffix
+DNA Pattern Search
+Search Large Text
+Virus Signature Match
+Pattern Occurrences
+Log Search
+Text Editor Search
+Cyclic String Match
+Keyword Matching
+Search Engine Query
+
+Complexity
+
+O(n+m)
+12. Rabin-Karp Pattern
+When to Use
+String Matching
+Rolling Hash
+Problems
+Substring Search
+Repeated DNA Sequence
+Pattern Matching
+Plagiarism Detection
+Longest Duplicate Substring
+Search Suggestions
+Duplicate String Detection
+Text Search
+Log Pattern Search
+Search Multiple Patterns
+Search Large Documents
+Common Substring
+Repeated Pattern Detection
+Search Engine Matching
+DNA Matching
+Most Important String Interview Problems
+
+Practice these first:
+
+Valid Anagram
+Group Anagrams
+Longest Substring Without Repeating Characters
+Minimum Window Substring
+Valid Palindrome
+Longest Palindromic Substring
+Reverse Words In String
+Find All Anagrams
+String Compression
+Longest Common Prefix
+Implement strStr (KMP)
+Decode String
+Word Break
+Edit Distance
+Longest Common Subsequence
+Trie Implementation
+Word Search II
+Regex Matching
+Wildcard Matching
+Longest Palindromic Subsequence
+Recommended Learning Order
+HashMap + HashSet
+Two Pointers
+Sliding Window
+Palindrome
+Stack
+KMP
+Rabin-Karp
+Dynamic Programming
+Trie
+Advanced String Algorithms (Z Algorithm, Manacher's Algorithm, Suffix Array)
+
+Mastering these patterns will cover the vast majority of string questions asked in Java interviews.
